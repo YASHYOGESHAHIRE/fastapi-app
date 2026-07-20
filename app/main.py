@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"message": "Hello from Azure VM 🚀"}
+    return {"message": "CI/CD is working 🚀"}
 
 @app.get("/health")
 def health():
